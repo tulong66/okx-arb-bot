@@ -1,0 +1,311 @@
+{
+  "generated_at_utc": "2026-02-28T07:49:47.114082+00:00",
+  "total_markets_scanned": 140000,
+  "total_btc_updown_candidates": 6677,
+  "baseline_1h_candidates": 99,
+  "parsed_1h_confident": 99,
+  "parsed_15m_confident": 2952,
+  "parsed_5m_confident": 0,
+  "success_rate_1h": 1.0,
+  "whitelist_patterns": [
+    "Bitcoin Up or Down - <Month Day>, <HH:MMAM>-<HH:MMPM> ET"
+  ],
+  "blacklist_patterns": [
+    "Bitcoin Up or Down on <Month Day>? (no intraday time range)",
+    "Bitcoin Up or Down in <Month/Qx>? (period aggregate, non-1h)"
+  ],
+  "examples_1h": [
+    {
+      "question": "Bitcoin Up or Down - May 23 (4 PM ET Candle)",
+      "end_date_iso": "2025-05-23T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": false,
+      "tenor_minutes": 60,
+      "tenor_label": "BTC 1h",
+      "confidence": 0.8999999999999999,
+      "parse_ok": true,
+      "reason": "candle_hour=4PM;date_mismatch"
+    },
+    {
+      "question": "Bitcoin Up or Down – May 28 (11 AM ET Candle)",
+      "end_date_iso": "2025-05-28T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": false,
+      "tenor_minutes": 60,
+      "tenor_label": "BTC 1h",
+      "confidence": 0.9999999999999999,
+      "parse_ok": true,
+      "reason": "candle_hour=11AM"
+    },
+    {
+      "question": "Bitcoin Up or Down – May 28 (4 AM ET Candle)",
+      "end_date_iso": "2025-05-28T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": false,
+      "tenor_minutes": 60,
+      "tenor_label": "BTC 1h",
+      "confidence": 0.9999999999999999,
+      "parse_ok": true,
+      "reason": "candle_hour=4AM"
+    },
+    {
+      "question": "Bitcoin Up or Down – May 28 (9 AM ET Candle)",
+      "end_date_iso": "2025-05-28T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": false,
+      "tenor_minutes": 60,
+      "tenor_label": "BTC 1h",
+      "confidence": 0.9999999999999999,
+      "parse_ok": true,
+      "reason": "candle_hour=9AM"
+    },
+    {
+      "question": "Bitcoin Up or Down – May 28 (8 PM ET Candle)",
+      "end_date_iso": "2025-05-28T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": false,
+      "tenor_minutes": 60,
+      "tenor_label": "BTC 1h",
+      "confidence": 0.9999999999999999,
+      "parse_ok": true,
+      "reason": "candle_hour=8PM"
+    },
+    {
+      "question": "Bitcoin Up or Down – May 28 (2 AM ET Candle)",
+      "end_date_iso": "2025-05-28T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": false,
+      "tenor_minutes": 60,
+      "tenor_label": "BTC 1h",
+      "confidence": 0.9999999999999999,
+      "parse_ok": true,
+      "reason": "candle_hour=2AM"
+    },
+    {
+      "question": "Bitcoin Up or Down – May 28 (12 PM ET Candle)",
+      "end_date_iso": "2025-05-28T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": false,
+      "tenor_minutes": 60,
+      "tenor_label": "BTC 1h",
+      "confidence": 0.9999999999999999,
+      "parse_ok": true,
+      "reason": "candle_hour=12PM"
+    },
+    {
+      "question": "Bitcoin Up or Down – May 28 (6 AM ET Candle)",
+      "end_date_iso": "2025-05-28T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": false,
+      "tenor_minutes": 60,
+      "tenor_label": "BTC 1h",
+      "confidence": 0.9999999999999999,
+      "parse_ok": true,
+      "reason": "candle_hour=6AM"
+    }
+  ],
+  "examples_15m": [
+    {
+      "question": "Bitcoin Up or Down - September 12, 9:15PM-9:30PM ET",
+      "end_date_iso": "2025-09-13T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": true,
+      "tenor_minutes": 15,
+      "tenor_label": "BTC 15m",
+      "confidence": 1.0,
+      "parse_ok": true,
+      "reason": "time_range=9:15PM-9:30PM"
+    },
+    {
+      "question": "Bitcoin Up or Down - September 12, 9:00PM-9:15PM ET",
+      "end_date_iso": "2025-09-13T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": true,
+      "tenor_minutes": 15,
+      "tenor_label": "BTC 15m",
+      "confidence": 1.0,
+      "parse_ok": true,
+      "reason": "time_range=9:00PM-9:15PM"
+    },
+    {
+      "question": "Bitcoin Up or Down - September 12, 8:45PM-9:00PM ET",
+      "end_date_iso": "2025-09-13T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": true,
+      "tenor_minutes": 15,
+      "tenor_label": "BTC 15m",
+      "confidence": 1.0,
+      "parse_ok": true,
+      "reason": "time_range=8:45PM-9:00PM"
+    },
+    {
+      "question": "Bitcoin Up or Down - September 13, 7:15AM-7:30AM ET",
+      "end_date_iso": "2025-09-13T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": true,
+      "tenor_minutes": 15,
+      "tenor_label": "BTC 15m",
+      "confidence": 0.8999999999999999,
+      "parse_ok": true,
+      "reason": "time_range=7:15AM-7:30AM;date_mismatch"
+    },
+    {
+      "question": "Bitcoin Up or Down - September 13, 5:30AM-5:45AM ET",
+      "end_date_iso": "2025-09-13T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": true,
+      "tenor_minutes": 15,
+      "tenor_label": "BTC 15m",
+      "confidence": 0.8999999999999999,
+      "parse_ok": true,
+      "reason": "time_range=5:30AM-5:45AM;date_mismatch"
+    },
+    {
+      "question": "Bitcoin Up or Down - September 13, 3:45PM-4:00PM ET",
+      "end_date_iso": "2025-09-13T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": true,
+      "tenor_minutes": 15,
+      "tenor_label": "BTC 15m",
+      "confidence": 0.8999999999999999,
+      "parse_ok": true,
+      "reason": "time_range=3:45PM-4:00PM;date_mismatch"
+    },
+    {
+      "question": "Bitcoin Up or Down - September 13, 6:00AM-6:15AM ET",
+      "end_date_iso": "2025-09-13T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": true,
+      "tenor_minutes": 15,
+      "tenor_label": "BTC 15m",
+      "confidence": 0.8999999999999999,
+      "parse_ok": true,
+      "reason": "time_range=6:00AM-6:15AM;date_mismatch"
+    },
+    {
+      "question": "Bitcoin Up or Down - September 12, 11:00PM-11:15PM ET",
+      "end_date_iso": "2025-09-13T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": true,
+      "tenor_minutes": 15,
+      "tenor_label": "BTC 15m",
+      "confidence": 1.0,
+      "parse_ok": true,
+      "reason": "time_range=11:00PM-11:15PM"
+    }
+  ],
+  "examples_other": [
+    {
+      "question": "Bitcoin Up or Down on March 15? (noon)",
+      "end_date_iso": "2025-03-15T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": false,
+      "tenor_minutes": null,
+      "tenor_label": null,
+      "confidence": 0.7499999999999999,
+      "parse_ok": false,
+      "reason": "no_time_range"
+    },
+    {
+      "question": "Bitcoin Up or Down on March 17?",
+      "end_date_iso": "2025-03-17T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": false,
+      "tenor_minutes": null,
+      "tenor_label": null,
+      "confidence": 0.7499999999999999,
+      "parse_ok": false,
+      "reason": "no_time_range"
+    },
+    {
+      "question": "Bitcoin Up or Down on March 13?",
+      "end_date_iso": "2025-03-14T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": false,
+      "tenor_minutes": null,
+      "tenor_label": null,
+      "confidence": 0.7499999999999999,
+      "parse_ok": false,
+      "reason": "no_time_range"
+    },
+    {
+      "question": "Bitcoin Up or Down on March 18?",
+      "end_date_iso": "2025-03-18T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": false,
+      "tenor_minutes": null,
+      "tenor_label": null,
+      "confidence": 0.7499999999999999,
+      "parse_ok": false,
+      "reason": "no_time_range"
+    },
+    {
+      "question": "Bitcoin Up or Down on March 19?",
+      "end_date_iso": "2025-03-19T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": false,
+      "tenor_minutes": null,
+      "tenor_label": null,
+      "confidence": 0.7499999999999999,
+      "parse_ok": false,
+      "reason": "no_time_range"
+    },
+    {
+      "question": "Bitcoin Up or Down on March 14?",
+      "end_date_iso": "2025-03-15T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": false,
+      "tenor_minutes": null,
+      "tenor_label": null,
+      "confidence": 0.7499999999999999,
+      "parse_ok": false,
+      "reason": "no_time_range"
+    },
+    {
+      "question": "Bitcoin Up or Down on March 16?",
+      "end_date_iso": "2025-03-16T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": false,
+      "tenor_minutes": null,
+      "tenor_label": null,
+      "confidence": 0.7499999999999999,
+      "parse_ok": false,
+      "reason": "no_time_range"
+    },
+    {
+      "question": "Bitcoin Up or Down on March 20?",
+      "end_date_iso": "2025-03-20T00:00:00Z",
+      "is_btc": true,
+      "is_updown": true,
+      "has_time_range": false,
+      "tenor_minutes": null,
+      "tenor_label": null,
+      "confidence": 0.7499999999999999,
+      "parse_ok": false,
+      "reason": "no_time_range"
+    }
+  ]
+}

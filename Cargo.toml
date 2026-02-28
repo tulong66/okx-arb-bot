@@ -1,0 +1,25 @@
+[package]
+name = "okx-arb-bot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chrono = { version = "0.4", features = ["clock", "serde"] }
+clap = { version = "4", features = ["derive"] }
+csv = "1"
+figment = { version = "0.10", features = ["toml", "env"] }
+futures-util = "0.3"
+reqwest = { version = "0.12", features = ["json", "rustls-tls"] }
+rust_decimal = { version = "1", features = ["serde"] }
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+statrs = "0.18"
+thiserror = "2"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time"] }
+tokio-tungstenite = { version = "0.24", features = ["rustls-tls-native-roots"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["fmt", "env-filter"] }
+
+[dev-dependencies]
+tempfile = "3"

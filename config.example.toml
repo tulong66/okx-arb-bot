@@ -1,0 +1,34 @@
+[app]
+name = "okx-arb-bot"
+log_level = "info"
+
+[okx]
+rest_base_url = "https://www.okx.com"
+ws_public_url = "wss://ws.okx.com:8443/ws/v5/public"
+inst_type = "OPTION"
+uly = "BTC-USD"
+swap_inst_id = "BTC-USDT-SWAP"
+timeout_secs = 10
+
+[stream]
+reconnect_backoff_secs = 1
+reconnect_backoff_max_secs = 30
+state_stale_ttl_secs = 15
+
+[data]
+data_dir = "data"
+enable_csv = true
+
+[strategy]
+market_tenor_allowlist = ["BTC 1h"]
+min_net_edge_bps = 0
+stake_usdc = 5
+default_fee_rate_bps = 0
+default_slippage_bps = 10
+default_latency_penalty_bps = 3
+signal_output_path = "signals/okx_vol_arb.jsonl"
+gamma_base_url = "https://gamma-api.polymarket.com"
+clob_base_url = "https://clob.polymarket.com"
+bitcoin_tag_id = "235"
+gamma_max_pages = 4
+gamma_page_limit = 200

@@ -1,0 +1,333 @@
+{
+  "generated_at_utc": "2026-02-28T07:36:53.665828+00:00",
+  "selected_market_question": "Will bitcoin hit $1m before GTA VI?",
+  "selected_market_tenor": "BTC other",
+  "selected_market_liquidity": null,
+  "selected_market_volume": null,
+  "conflict_no_btc_1h_open": true,
+  "orderbook": {
+    "best_bid": 0.485,
+    "best_ask": 0.486,
+    "spread_bps": 20.576131687242817,
+    "bid_levels": 51,
+    "ask_levels": 32
+  },
+  "slippage_estimates": [
+    {
+      "target_usdc": 1.0,
+      "filled": 1.0,
+      "vwap": 0.486,
+      "best_ask": 0.486,
+      "slippage_bps": 0.0
+    },
+    {
+      "target_usdc": 5.0,
+      "filled": 1.0,
+      "vwap": 0.48668594794056047,
+      "best_ask": 0.486,
+      "slippage_bps": 14.114155155565493
+    },
+    {
+      "target_usdc": 20.0,
+      "filled": 1.0,
+      "vwap": 0.48767082219501834,
+      "best_ask": 0.486,
+      "slippage_bps": 34.37905751066566
+    },
+    {
+      "target_usdc": 100.0,
+      "filled": 1.0,
+      "vwap": 0.4886644829659955,
+      "best_ask": 0.486,
+      "slippage_bps": 54.82475238673929
+    }
+  ],
+  "test_order": {
+    "post": {
+      "errorMsg": "",
+      "orderID": "0x553e7e03956c121e68e8c1630302abe3bc7d7a33dc32257231937e4e8f4f5c0b",
+      "takingAmount": "",
+      "makingAmount": "",
+      "status": "live",
+      "success": true
+    },
+    "cancel": {
+      "not_canceled": {},
+      "canceled": [
+        "0x553e7e03956c121e68e8c1630302abe3bc7d7a33dc32257231937e4e8f4f5c0b"
+      ]
+    }
+  },
+  "fee_observed_recent": [
+    {
+      "trade_id": "1659921e-f4bc-4675-b802-ff32693cfdfa",
+      "market": "0x8b865a6157fe55f1771a591a2c074f793952cab6be5d06becbea8b2401d5ae1b",
+      "question": "Bitcoin Up or Down - February 27, 1PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.67",
+      "size": "43",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "25efd8f7-453e-4663-a004-bef891e1b3b0",
+      "market": "0x8b865a6157fe55f1771a591a2c074f793952cab6be5d06becbea8b2401d5ae1b",
+      "question": "Bitcoin Up or Down - February 27, 1PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.67",
+      "size": "0.74",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "42aa9540-90f2-485c-babe-411216260e1c",
+      "market": "0x8b865a6157fe55f1771a591a2c074f793952cab6be5d06becbea8b2401d5ae1b",
+      "question": "Bitcoin Up or Down - February 27, 1PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.66",
+      "size": "7.575755",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "0c977024-4d91-4b29-b75e-0ddea0db4ddc",
+      "market": "0x8b865a6157fe55f1771a591a2c074f793952cab6be5d06becbea8b2401d5ae1b",
+      "question": "Bitcoin Up or Down - February 27, 1PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.37",
+      "size": "5",
+      "side": "SELL"
+    },
+    {
+      "trade_id": "c5c2df6c-1547-46ee-a3c9-16ecc1744f31",
+      "market": "0x8b865a6157fe55f1771a591a2c074f793952cab6be5d06becbea8b2401d5ae1b",
+      "question": "Bitcoin Up or Down - February 27, 1PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.36",
+      "size": "5",
+      "side": "SELL"
+    },
+    {
+      "trade_id": "083e9a83-a6a0-4c59-af1d-bcf83f85a6d0",
+      "market": "0x8b865a6157fe55f1771a591a2c074f793952cab6be5d06becbea8b2401d5ae1b",
+      "question": "Bitcoin Up or Down - February 27, 1PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.66",
+      "size": "55",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "3a204ce1-1467-4ae0-8970-c577c0d763c6",
+      "market": "0x8b865a6157fe55f1771a591a2c074f793952cab6be5d06becbea8b2401d5ae1b",
+      "question": "Bitcoin Up or Down - February 27, 1PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.51",
+      "size": "9.8",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "899628ed-6d6e-4c5c-81d2-dbeb1fcbd025",
+      "market": "0x8b865a6157fe55f1771a591a2c074f793952cab6be5d06becbea8b2401d5ae1b",
+      "question": "Bitcoin Up or Down - February 27, 1PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.51",
+      "size": "9.80392",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "47ddbc33-2fb3-4689-ad81-3a0c44290e07",
+      "market": "0xd01c9ee8f16bbbb4aa54d089efc279a1e3fc87357cb103b1e5ea3b9367ec0e5d",
+      "question": "Bitcoin Up or Down - February 27, 12PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.8",
+      "size": "10",
+      "side": "SELL"
+    },
+    {
+      "trade_id": "97c1cd3d-e2ac-41d3-9290-3cb4241a9fc9",
+      "market": "0xd01c9ee8f16bbbb4aa54d089efc279a1e3fc87357cb103b1e5ea3b9367ec0e5d",
+      "question": "Bitcoin Up or Down - February 27, 12PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.24",
+      "size": "121",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "ed5ff1df-7fd0-4bf1-a695-d323ec61aded",
+      "market": "0xd01c9ee8f16bbbb4aa54d089efc279a1e3fc87357cb103b1e5ea3b9367ec0e5d",
+      "question": "Bitcoin Up or Down - February 27, 12PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.85",
+      "size": "91.05",
+      "side": "SELL"
+    },
+    {
+      "trade_id": "923b5633-7f20-4f1f-851c-8038eb5a849b",
+      "market": "0xd01c9ee8f16bbbb4aa54d089efc279a1e3fc87357cb103b1e5ea3b9367ec0e5d",
+      "question": "Bitcoin Up or Down - February 27, 12PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.2",
+      "size": "12.9",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "832911af-db95-4339-a4c4-518e2a3fb770",
+      "market": "0xd01c9ee8f16bbbb4aa54d089efc279a1e3fc87357cb103b1e5ea3b9367ec0e5d",
+      "question": "Bitcoin Up or Down - February 27, 12PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.2",
+      "size": "25",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "1ea95e8e-365c-430b-a03a-d837afcae823",
+      "market": "0xd01c9ee8f16bbbb4aa54d089efc279a1e3fc87357cb103b1e5ea3b9367ec0e5d",
+      "question": "Bitcoin Up or Down - February 27, 12PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.2",
+      "size": "17.55",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "31e27188-36e6-42ca-bb90-d4517cb55121",
+      "market": "0xd01c9ee8f16bbbb4aa54d089efc279a1e3fc87357cb103b1e5ea3b9367ec0e5d",
+      "question": "Bitcoin Up or Down - February 27, 12PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.2",
+      "size": "6.7",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "afa9ce5e-9f55-438a-9f52-4098ac0d0076",
+      "market": "0xd01c9ee8f16bbbb4aa54d089efc279a1e3fc87357cb103b1e5ea3b9367ec0e5d",
+      "question": "Bitcoin Up or Down - February 27, 12PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.2",
+      "size": "39.89",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "5984faec-cce5-4fc2-8c07-ef515b02405b",
+      "market": "0xd01c9ee8f16bbbb4aa54d089efc279a1e3fc87357cb103b1e5ea3b9367ec0e5d",
+      "question": "Bitcoin Up or Down - February 27, 12PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.86",
+      "size": "105.88",
+      "side": "SELL"
+    },
+    {
+      "trade_id": "0b98539e-64c0-4439-8785-cbc2ab6ded00",
+      "market": "0xd01c9ee8f16bbbb4aa54d089efc279a1e3fc87357cb103b1e5ea3b9367ec0e5d",
+      "question": "Bitcoin Up or Down - February 27, 12PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.81",
+      "size": "105.888884",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "07c62148-f58d-42d6-9d1e-f23f1b6ba983",
+      "market": "0xd01c9ee8f16bbbb4aa54d089efc279a1e3fc87357cb103b1e5ea3b9367ec0e5d",
+      "question": "Bitcoin Up or Down - February 27, 12PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.24",
+      "size": "2.32",
+      "side": "SELL"
+    },
+    {
+      "trade_id": "68b3048f-8bc1-484e-9065-141fb936669b",
+      "market": "0xd01c9ee8f16bbbb4aa54d089efc279a1e3fc87357cb103b1e5ea3b9367ec0e5d",
+      "question": "Bitcoin Up or Down - February 27, 12PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.18",
+      "size": "7.67",
+      "side": "SELL"
+    },
+    {
+      "trade_id": "22087cd7-83d8-41b6-97e7-e358b565812e",
+      "market": "0xd01c9ee8f16bbbb4aa54d089efc279a1e3fc87357cb103b1e5ea3b9367ec0e5d",
+      "question": "Bitcoin Up or Down - February 27, 12PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.7",
+      "size": "727.845351",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "7f2d3ae7-a623-4a5a-b709-e213145658b6",
+      "market": "0xd01c9ee8f16bbbb4aa54d089efc279a1e3fc87357cb103b1e5ea3b9367ec0e5d",
+      "question": "Bitcoin Up or Down - February 27, 12PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.69",
+      "size": "145.816426",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "8105d294-8058-46f6-8c79-2c7a268ada72",
+      "market": "0xd01c9ee8f16bbbb4aa54d089efc279a1e3fc87357cb103b1e5ea3b9367ec0e5d",
+      "question": "Bitcoin Up or Down - February 27, 12PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.45",
+      "size": "15",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "e24b251b-93a6-4f65-bf2d-adf6bec7bdce",
+      "market": "0xd01c9ee8f16bbbb4aa54d089efc279a1e3fc87357cb103b1e5ea3b9367ec0e5d",
+      "question": "Bitcoin Up or Down - February 27, 12PM ET",
+      "fee_rate_bps": "0",
+      "price": "0.6",
+      "size": "64.97",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "0012971a-ae6b-40e1-bb68-1928b9985910",
+      "market": "0xc2a1d1ec14425523a3f1b746f4fca0b75a71e25c2010dcb1518d35f7351f558c",
+      "question": "Bitcoin Up or Down - February 27, 11AM ET",
+      "fee_rate_bps": "0",
+      "price": "0.96",
+      "size": "89.92",
+      "side": "SELL"
+    },
+    {
+      "trade_id": "9c23accd-160d-4c17-98ee-e4c6c904abd9",
+      "market": "0xc2a1d1ec14425523a3f1b746f4fca0b75a71e25c2010dcb1518d35f7351f558c",
+      "question": "Bitcoin Up or Down - February 27, 11AM ET",
+      "fee_rate_bps": "0",
+      "price": "0.52",
+      "size": "89.925768",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "e489f45c-6b6e-49fb-8b92-f3c8d185e5bd",
+      "market": "0xe64dfd4f1776940053b875d7fc0a6f3ae7203cfc4a12cdb9688e7faf38bc16e7",
+      "question": "Bitcoin Up or Down - February 27, 10AM ET",
+      "fee_rate_bps": "0",
+      "price": "0.8",
+      "size": "5",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "90c0f33c-e96d-420c-bad7-22cd86e80a2c",
+      "market": "0xe64dfd4f1776940053b875d7fc0a6f3ae7203cfc4a12cdb9688e7faf38bc16e7",
+      "question": "Bitcoin Up or Down - February 27, 10AM ET",
+      "fee_rate_bps": "0",
+      "price": "0.8",
+      "size": "7.6",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "0f4adf8b-0fbf-4753-95be-9bf053a8edc3",
+      "market": "0xe64dfd4f1776940053b875d7fc0a6f3ae7203cfc4a12cdb9688e7faf38bc16e7",
+      "question": "Bitcoin Up or Down - February 27, 10AM ET",
+      "fee_rate_bps": "0",
+      "price": "0.8",
+      "size": "11.9875",
+      "side": "BUY"
+    },
+    {
+      "trade_id": "f38ce253-df5f-4416-8fd2-e4fe2146998f",
+      "market": "0xe64dfd4f1776940053b875d7fc0a6f3ae7203cfc4a12cdb9688e7faf38bc16e7",
+      "question": "Bitcoin Up or Down - February 27, 10AM ET",
+      "fee_rate_bps": "0",
+      "price": "0.8",
+      "size": "40",
+      "side": "BUY"
+    }
+  ]
+}

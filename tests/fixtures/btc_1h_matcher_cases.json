@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Bitcoin Up or Down - May 23 (4 PM ET Candle)",
+    "expect_is_btc_1h": true,
+    "expect_tenor_minutes": 60,
+    "note": "标准蜡烛格式"
+  },
+  {
+    "question": "Bitcoin Up or Down - February 28, 3:00AM-4:00AM ET",
+    "expect_is_btc_1h": true,
+    "expect_tenor_minutes": 60,
+    "note": "标准范围格式，恰好 60 分钟"
+  },
+  {
+    "question": "Bitcoin Up or Down - February 28, 3:45AM-4:00AM ET",
+    "expect_is_btc_1h": false,
+    "expect_tenor_minutes": 15,
+    "note": "15 分钟市场，应拒绝"
+  },
+  {
+    "question": "Bitcoin Up or Down - February 28, 3:30AM-4:00AM ET",
+    "expect_is_btc_1h": false,
+    "expect_tenor_minutes": 30,
+    "note": "30 分钟市场，应拒绝"
+  },
+  {
+    "question": "ETH Up or Down - May 23 (4 PM ET Candle)",
+    "expect_is_btc_1h": false,
+    "expect_tenor_minutes": 60,
+    "note": "非 BTC，应拒绝"
+  },
+  {
+    "question": "Bitcoin price prediction for tomorrow",
+    "expect_is_btc_1h": false,
+    "expect_tenor_minutes": null,
+    "note": "缺少 up or down，应拒绝"
+  },
+  {
+    "question": "$BTC Up or Down - March 1, 11:00PM-12:00AM ET",
+    "expect_is_btc_1h": true,
+    "expect_tenor_minutes": 60,
+    "note": "跨午夜，$BTC 变体"
+  },
+  {
+    "question": "Will btc be up or down - March 1, 8:00AM-9:00AM ET",
+    "expect_is_btc_1h": true,
+    "expect_tenor_minutes": 60,
+    "note": "btc 小写关键词变体"
+  },
+  {
+    "question": "BTC Up or Down - March 1, 8:00AM-8:45AM ET",
+    "expect_is_btc_1h": false,
+    "expect_tenor_minutes": 45,
+    "note": "45 分钟范围，应拒绝"
+  },
+  {
+    "question": "",
+    "expect_is_btc_1h": false,
+    "expect_tenor_minutes": null,
+    "note": "空字符串边界"
+  },
+  {
+    "question": "1234567890",
+    "expect_is_btc_1h": false,
+    "expect_tenor_minutes": null,
+    "note": "纯数字边界"
+  },
+  {
+    "question": "Bitcoin Up or Down - March 1 (4 PM ET Candle) extra text",
+    "expect_is_btc_1h": true,
+    "expect_tenor_minutes": 60,
+    "note": "蜡烛格式带额外后缀，仍应通过"
+  }
+]
